@@ -154,6 +154,14 @@ h2{font-size:clamp(1.65rem,5.4vw,2.6rem);color:var(--green)}
 .fit li::before{content:"✓";flex:0 0 26px;height:26px;border-radius:50%;background:var(--cta);color:#fff;font-weight:800;font-size:.85rem;display:grid;place-items:center;scale:0;transition:scale .45s cubic-bezier(.3,1.7,.5,1) .15s}
 .fit li.in::before{scale:1}
 .nofit-t{margin:2.2rem 0 0;font-size:1.15rem}
+.pg-lead{max-width:38rem;margin:1rem auto 0;color:var(--ink-2)}
+.pgs{display:flex;gap:1rem;margin-top:1.8rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.3rem .2rem 1rem;scrollbar-width:none}
+.pgs::-webkit-scrollbar{display:none}
+.pgs figure{flex:0 0 78%;margin:0;scroll-snap-align:center}
+.pgs img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.pgs figcaption{margin-top:.6rem;font-size:.85rem;font-weight:600;color:var(--ink-2)}
+@media(min-width:760px){.pgs{overflow:visible}.pgs figure{flex:1 1 0}}
+.pg-note{margin:1.2rem auto 0;font-size:.88rem;color:var(--ink-2)}
 .nofit li::before{content:"✕";background:#a8a29e}
 .nofit li:hover{border-color:var(--line);background:var(--bg)}
 
@@ -364,8 +372,6 @@ fbq('track','PageView');
       <span class="chip c3">🛡️ 7 dias de garantia</span>
       <div class="banner" id="tilt"><img src="img/banner.jpg" width="1028" height="770" alt="365 Receitas Sem Açúcar, Sem Glúten e Sem Lactose"></div>
     </div>
-    <p class="desc" data-r="up">Pães, bolos, doces, lanches e pratos do dia a dia em versões mais leves — e tão gostosas quanto as originais — para mudar a sua rotina na cozinha.</p>
-    <div class="cta-row"><a class="btn" href="#planos">QUERO AS RECEITAS</a></div>
     <ul class="trust" data-r="up">
       <li>📱 Receba na hora por e-mail</li>
       <li>🔒 Pagamento 100% protegido</li>
@@ -385,15 +391,10 @@ fbq('track','PageView');
     <h2 style="color:var(--ink)" data-r="up">O que você <span class="ul">leva</span>:</h2>
     <ul class="benef">
       <li data-r="zoom" style="--d:0.00s"><span class="em">🍰</span>365 receitas, entre doces e salgadas</li>
-      <li data-r="zoom" style="--d:0.06s"><span class="em">🌿</span>Zero açúcar, zero glúten, zero lactose</li>
-      <li data-r="zoom" style="--d:0.12s"><span class="em">📖</span>Passo a passo simples e direto</li>
-      <li data-r="zoom" style="--d:0.18s"><span class="em">🍽️</span>Do café da manhã à sobremesa</li>
-      <li data-r="zoom" style="--d:0.24s"><span class="em">🪶</span>Leve no corpo, cheio de sabor</li>
-      <li data-r="zoom" style="--d:0.30s"><span class="em">👩‍🍳</span>Fácil até para quem nunca cozinhou</li>
-      <li data-r="zoom" style="--d:0.36s"><span class="em">✨</span>Chega de comida repetida e sem graça</li>
-      <li data-r="zoom" style="--d:0.42s"><span class="em">📱</span>Leia no celular ou imprima</li>
+      <li data-r="zoom" style="--d:0.06s"><span class="em">🌿</span>Sem açúcar refinado, sem glúten, sem lactose</li>
+      <li data-r="zoom" style="--d:0.12s"><span class="em">🍽️</span>Do café da manhã à sobremesa</li>
+      <li data-r="zoom" style="--d:0.18s"><span class="em">📱</span>Leia no celular ou imprima</li>
     </ul>
-    <div class="cta-row"><a class="btn" href="#planos">SIM, QUERO COMER BEM E MAIS LEVE</a></div>
     <div class="car" data-r="up"><button class="pv" aria-label="Anterior">‹</button><button class="nx" aria-label="Próximo">›</button><div class="vit" id="vit">
       <img src="img/vitrine-1.jpg" width="500" height="400" loading="lazy" alt="Receita leve sem açúcar, sem glúten e sem lactose 1">
       <img src="img/vitrine-2.jpg" width="500" height="400" loading="lazy" alt="Receita leve sem açúcar, sem glúten e sem lactose 2">
@@ -419,61 +420,7 @@ fbq('track','PageView');
       <article><img src="img/brownie.jpg" width="520" height="520" loading="lazy" alt="Brownie fit de chocolate"><div><h3>Brownie fit de chocolate</h3><p>Molhadinho e intenso, sem farinha de trigo</p></div></article>
       <article><img src="img/cookie.jpg" width="520" height="520" loading="lazy" alt="Cookie crocante sem glúten"><div><h3>Cookie crocante sem glúten</h3><p>Crocante na borda, macio no meio</p></div></article>
     </div>
-  </div>
-</section>
-
-<!-- ===== +357 ===== -->
-<section class="sec dark lift">
-  <div class="wrap center">
-    <h2 data-r="up">Além dessas 8, mais <span data-count="357">357</span> receitas: 365 no total</h2>
-    <div data-r="zoom"><div class="mos"><img src="img/mosaico.jpg" width="539" height="463" loading="lazy" alt="Mosaico com prévia das 357 receitas extras da Chef Luana"></div></div>
-    <p class="cats-t">Organizadas em 8 categorias:</p>
-    <ul class="cats">
-      <li data-r="zoom" style="--d:0.00s">Café da Manhã Leve (50 receitas)</li>
-      <li data-r="zoom" style="--d:0.05s">Pães, Bolos e Massas Sem Glúten (55 receitas)</li>
-      <li data-r="zoom" style="--d:0.10s">Almoços e Jantares Práticos (70 receitas)</li>
-      <li data-r="zoom" style="--d:0.15s">Lanches e Salgados Saudáveis (50 receitas)</li>
-      <li data-r="zoom" style="--d:0.20s">Sobremesas Sem Açúcar (65 receitas)</li>
-      <li data-r="zoom" style="--d:0.25s">Receitas Sem Lactose Cremosas (35 receitas)</li>
-      <li data-r="zoom" style="--d:0.30s">Molhos, Cremes e Acompanhamentos (25 receitas)</li>
-      <li data-r="zoom" style="--d:0.35s">Bebidas, Vitaminas e Extras (15 receitas)</li>
-    </ul>
-    <div class="cta-row"><a class="btn" href="#planos">QUERO O LIVRO COMPLETO</a></div>
-  </div>
-</section>
-
-<!-- ===== PARA VOCÊ ===== -->
-<section class="sec white lift">
-  <div class="wrap center">
-    <h2 data-r="up">Feito <span class="ul">sob medida</span> para você que:</h2>
-    <ul class="fit" style="text-align:left">
-      <li data-r="left" style="--d:0.00s">Quer se alimentar melhor sem cair na comida sem gosto</li>
-      <li data-r="left" style="--d:0.09s">Percebe que açúcar, glúten ou lactose não caem bem</li>
-      <li data-r="left" style="--d:0.18s">Quer fazer em casa pratos leves, bonitos e gostosos</li>
-      <li data-r="left" style="--d:0.27s">Cansou de pesquisar receita e acabar fazendo sempre a mesma coisa</li>
-      <li data-r="left" style="--d:0.36s">Precisa de ideias rápidas para todas as refeições do dia</li>
-      <li data-r="left" style="--d:0.45s">Quer que a família inteira coma bem, sem fazer duas comidas</li>
-    </ul>
-    <h3 class="nofit-t" data-r="up">E não é para você se:</h3>
-    <ul class="fit nofit" style="text-align:left">
-      <li data-r="left" style="--d:0.00s">Procura dieta de emagrecimento ou tratamento de saúde: aqui são receitas, não orientação médica ou nutricional</li>
-      <li data-r="left" style="--d:0.09s">Espera uma foto em cada receita: o e-book é em texto, com ingredientes, modo de preparo e dicas</li>
-      <li data-r="left" style="--d:0.18s">Quer aplicativo ou videoaulas: a entrega é em PDF, para ler no celular ou imprimir</li>
-    </ul>
-  </div>
-</section>
-
-<!-- ===== BÔNUS ===== -->
-<section class="sec cream">
-  <div class="wrap narrow center">
-    <span class="gift">🎁 BÔNUS DA OFERTA COMPLETA</span>
-    <h2 data-r="up">LEVE JUNTO, SEM PAGAR NADA A MAIS <span class="h-sub">3 materiais extras:</span></h2>
-    <div class="bonus">
-      <article data-r="left" style="--d:0.00s"><span class="n">BÔNUS 1</span><img src="img/bonus-lista.jpg" width="377" height="377" loading="lazy" alt="Lista de compras para receitas sem açúcar, sem glúten e sem lactose"><div><h3>Lista de Compras Essenciais</h3><p>O que ter em casa para fazer qualquer receita do livro.</p><div class="v"><span class="free">✓ INCLUSO NA OFERTA COMPLETA</span></div></div></article>
-      <article><span class="n">BÔNUS 2</span><img src="img/bonus-cardapio.jpg" width="377" height="377" loading="lazy" alt="Cardápio de 30 dias com refeições leves e práticas"><div><h3>Cardápio de 30 Dias</h3><p>Um mês de refeições já planejadas, do café ao jantar.</p><div class="v"><span class="free">✓ INCLUSO NA OFERTA COMPLETA</span></div></div></article>
-      <article><span class="n">BÔNUS 3</span><img src="img/bonus-guia.jpg" width="377" height="377" loading="lazy" alt="Guia de substituições para açúcar, glúten e lactose"><div><h3>Guia de Substituições</h3><p>O que usar no lugar de cada ingrediente sem perder textura nem sabor.</p><div class="v"><span class="free">✓ INCLUSO NA OFERTA COMPLETA</span></div></div></article>
-    </div>
-    <p class="total" data-r="zoom">💚 OS 3 BÔNUS JÁ ESTÃO INCLUSOS NA OFERTA COMPLETA</p>
+    <p class="pg-note" style="font-weight:600;color:var(--ink)">Essas 8 e mais 357: são 365 receitas em 8 categorias, do café da manhã às bebidas.</p>
   </div>
 </section>
 
@@ -558,16 +505,34 @@ fbq('track','PageView');
   </div>
 </section>
 
-<!-- ===== COMO RECEBER ===== -->
-<section class="sec white">
-  <div class="wrap narrow center">
-    <h2 data-r="up">Como o acesso <span class="ul">CHEGA</span> até você:</h2>
-    <p class="how-sub">Liberado em segundos, do jeito que você preferir ✨</p>
-    <ul class="how">
-      <li data-r="up" style="--d:0.00s"><span class="em">📱</span><b>No Celular</b><span>Abra onde você estiver</span></li>
-      <li data-r="up" style="--d:0.08s"><span class="em">💻</span><b>No Computador</b><span>Tela grande na hora de cozinhar</span></li>
-      <li data-r="up" style="--d:0.16s"><span class="em">🖨️</span><b>Para Imprimir</b><span>Monte seu caderno de receitas</span></li>
-      <li data-r="up" style="--d:0.24s"><span class="em">⚡</span><b>Envio Imediato</b><span>Assim que o pagamento confirma</span></li>
+<!-- ===== POR DENTRO ===== -->
+<section class="sec white lift">
+  <div class="wrap center">
+    <h2 data-r="up">Veja como é <span class="ul">por dentro</span></h2>
+    <p class="pg-lead" data-r="up">Páginas reais do e-book: sumário organizado por categoria e cada receita com rendimento, tempo, ingredientes, modo de preparo e dica.</p>
+    <div class="pgs">
+      <figure data-r="up" style="--d:0s"><img src="img/pagina-sumario.jpg" width="560" height="793" loading="lazy" alt="Página do sumário do e-book, com as receitas numeradas por categoria"><figcaption>Sumário por categoria</figcaption></figure>
+      <figure data-r="up" style="--d:.08s"><img src="img/pagina-bolo.jpg" width="560" height="793" loading="lazy" alt="Página da receita de bolo de cenoura com cobertura cremosa"><figcaption>Receita nº 081</figcaption></figure>
+      <figure data-r="up" style="--d:.16s"><img src="img/pagina-panqueca.jpg" width="560" height="793" loading="lazy" alt="Página da receita de panqueca leve de banana"><figcaption>Receita nº 001</figcaption></figure>
+    </div>
+    <p class="pg-note">As receitas vêm em texto. As fotos desta página ilustram alguns dos pratos.</p>
+  </div>
+</section>
+
+<!-- ===== PARA VOCÊ ===== -->
+<section class="sec white lift">
+  <div class="wrap center">
+    <h2 data-r="up">Feito <span class="ul">sob medida</span> para você que:</h2>
+    <ul class="fit" style="text-align:left">
+      <li data-r="left" style="--d:0.00s">Percebe que açúcar, glúten ou lactose não caem bem</li>
+      <li data-r="left" style="--d:0.09s">Cansou de pesquisar receita e acabar fazendo sempre a mesma coisa</li>
+      <li data-r="left" style="--d:0.18s">Quer que a família inteira coma bem, sem fazer duas comidas</li>
+    </ul>
+    <h3 class="nofit-t" data-r="up">E não é para você se:</h3>
+    <ul class="fit nofit" style="text-align:left">
+      <li data-r="left" style="--d:0.00s">Procura dieta de emagrecimento ou tratamento de saúde</li>
+      <li data-r="left" style="--d:0.09s">Espera uma foto em cada receita: o e-book é em texto</li>
+      <li data-r="left" style="--d:0.18s">Quer aplicativo ou videoaulas: a entrega é em PDF</li>
     </ul>
   </div>
 </section>
@@ -579,11 +544,7 @@ fbq('track','PageView');
     <h2 data-r="up">Perguntas Frequentes</h2>
     <div class="faq">
       <details data-r="up" style="--d:0.00s"><summary>Receita sem açúcar, glúten e lactose fica gostosa mesmo?</summary><p>Fica. Cada receita foi pensada para manter o sabor, a textura e a aparência da versão tradicional, só que sem esses três ingredientes. A ideia é comer melhor sem a sensação de estar de dieta.</p></details>
-      <details data-r="up" style="--d:0.04s"><summary>São receitas realmente mais saudáveis?</summary><p>São receitas mais leves e equilibradas, pensadas para quem quer reduzir açúcar, glúten e lactose no dia a dia — sem abrir mão da praticidade e do sabor, com opções para cada momento da rotina.</p></details>
       <details data-r="up" style="--d:0.08s"><summary>Vou precisar de ingredientes caros ou difíceis de achar?</summary><p>Não. A grande maioria usa ingredientes acessíveis, encontrados em qualquer mercado. A proposta é facilitar a sua rotina, não complicar.</p></details>
-      <details data-r="up" style="--d:0.12s"><summary>Dá para servir para a família inteira?</summary><p>Sim. As receitas agradam adultos e crianças, inclusive quem não tem nenhuma restrição — você faz uma comida só para todo mundo.</p></details>
-      <details data-r="up" style="--d:0.16s"><summary>O preparo é complicado?</summary><p>Não. Cada receita ocupa uma página, com rendimento, tempo, nível de dificuldade, lista de ingredientes, passo a passo numerado e uma dica da Luana. Feito para a cozinha do dia a dia.</p></details>
-      <details data-r="up" style="--d:0.20s"><summary>E se eu não souber cozinhar?</summary><p>Sem problema. O conteúdo é didático e pensado para iniciantes; quem tem pouca prática consegue acompanhar tranquilamente.</p></details>
       <details data-r="up" style="--d:0.24s"><summary>Como recebo o material?</summary><p>Assim que o pagamento é confirmado, os arquivos em PDF chegam no seu e-mail. O formato é A5, pensado para ler no celular e também para imprimir em casa.</p></details>
       <details data-r="up" style="--d:0.28s"><summary>E se não for o que eu esperava?</summary><p>Você tem 7 dias de garantia incondicional. Basta pedir o reembolso dentro do prazo e o valor é devolvido.</p></details>
       <details data-r="up" style="--d:0.32s"><summary>O acesso expira?</summary><p>Não. É vitalício: você paga uma vez e consulta as receitas quando quiser, para sempre.</p></details>
