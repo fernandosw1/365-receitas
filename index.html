@@ -676,15 +676,20 @@ document.querySelectorAll('[data-plan]').forEach(function(a){
     var ds = $('i', dots);
     function go(i){ cur = (i + slides.length) % slides.length; var sl = slides[cur]; vit.scrollTo({left: sl.offsetLeft - (vit.clientWidth - sl.clientWidth) / 2, behavior: RM ? 'auto' : 'smooth'}); }
     function mark(){ var c = vit.scrollLeft + vit.clientWidth / 2, best = 0, bd = 1e9; slides.forEach(function(sl, i){ var d = Math.abs(sl.offsetLeft + sl.clientWidth / 2 - c); if (d < bd){ bd = d; best = i; } }); cur = best; ds.forEach(function(d, i){ d.classList.toggle('on', i === best); }); }
-    function play(){ stop(); if (!RM) timer = setInterval(function(){ go(cur + 1); }, 3800); }
-    function stop(){ clearInterval(timer); }
+    function next(){ go(vit.scrollLeft >= vit.scrollWidth - vit.clientWidth - 4 ? 0 : cur + 1); }
+    function prev(){ go(vit.scrollLeft <= 4 ? slides.length - 1 : cur - 1); }
+    var wait;
+    function play(){ stop(); timer = setInterval(next, RM ? 5000 : 3000); }
+    function later(){ clearTimeout(wait); wait = setTimeout(play, 2500); }
+    function stop(){ clearInterval(timer); clearTimeout(wait); }
     vit.addEventListener('scroll', mark, {passive:true});
-    document.querySelector('.car .pv').addEventListener('click', function(){ go(cur - 1); play(); });
-    document.querySelector('.car .nx').addEventListener('click', function(){ go(cur + 1); play(); });
+    document.querySelector('.car .pv').addEventListener('click', function(){ prev(); play(); });
+    document.querySelector('.car .nx').addEventListener('click', function(){ next(); play(); });
     ['pointerdown','touchstart','mouseenter'].forEach(function(ev){ vit.addEventListener(ev, stop, {passive:true}); });
     vit.addEventListener('mouseleave', play);
+    ['pointerup','touchend','touchcancel'].forEach(function(ev){ vit.addEventListener(ev, later, {passive:true}); });
     mark();
-    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ es[0].isIntersecting ? play() : stop(); }, {threshold:.4}).observe(vit);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ es[0].isIntersecting ? play() : stop(); }, {threshold:.15}).observe(vit);
   }
 
 
