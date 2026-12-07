@@ -153,6 +153,9 @@ h2{font-size:clamp(1.65rem,5.4vw,2.6rem);color:var(--green)}
 .fit li:hover{translate:6px 0;border-color:#86efac;background:#f0fdf4}
 .fit li::before{content:"✓";flex:0 0 26px;height:26px;border-radius:50%;background:var(--cta);color:#fff;font-weight:800;font-size:.85rem;display:grid;place-items:center;scale:0;transition:scale .45s cubic-bezier(.3,1.7,.5,1) .15s}
 .fit li.in::before{scale:1}
+.nofit-t{margin:2.2rem 0 0;font-size:1.15rem}
+.nofit li::before{content:"✕";background:#a8a29e}
+.nofit li:hover{border-color:var(--line);background:var(--bg)}
 
 /* ---------- bônus ---------- */
 .gift{display:inline-block;background:var(--orange);color:#fff;border-radius:999px;padding:.35rem 1rem;font-weight:800;font-size:.82rem;margin-bottom:.9rem;animation:wig 3s ease-in-out infinite}
@@ -353,7 +356,7 @@ fbq('track','PageView');
   <div class="wrap">
     <p class="kicker" data-r="up"><i></i>Chef Luana Queiroz</p>
     <h1 data-r="up" style="--d:.08s">365 Receitas <span>Sem Açúcar, Sem Glúten e Sem Lactose</span></h1>
-    <p class="sub" data-r="up" style="--d:.16s">receitas simples para o dia a dia, sem abrir mão de comer com prazer</p>
+    <p class="sub" data-r="up" style="--d:.16s">para quem cozinha sem glúten e sem lactose e cansou de repetir os mesmos pratos</p>
     <div class="cta-row cta-top"><a class="btn" href="#planos">QUERO AS RECEITAS</a><p class="cta-note">A partir de R$ 10 · Pix · entrega imediata por e-mail</p></div>
     <div class="stage" data-r="zoom" style="--d:.24s">
       <span class="chip c1">🍰 365 receitas</span>
@@ -450,6 +453,12 @@ fbq('track','PageView');
       <li data-r="left" style="--d:0.27s">Cansou de pesquisar receita e acabar fazendo sempre a mesma coisa</li>
       <li data-r="left" style="--d:0.36s">Precisa de ideias rápidas para todas as refeições do dia</li>
       <li data-r="left" style="--d:0.45s">Quer que a família inteira coma bem, sem fazer duas comidas</li>
+    </ul>
+    <h3 class="nofit-t" data-r="up">E não é para você se:</h3>
+    <ul class="fit nofit" style="text-align:left">
+      <li data-r="left" style="--d:0.00s">Procura dieta de emagrecimento ou tratamento de saúde: aqui são receitas, não orientação médica ou nutricional</li>
+      <li data-r="left" style="--d:0.09s">Espera uma foto em cada receita: o e-book é em texto, com ingredientes, modo de preparo e dicas</li>
+      <li data-r="left" style="--d:0.18s">Quer aplicativo ou videoaulas: a entrega é em PDF, para ler no celular ou imprimir</li>
     </ul>
   </div>
 </section>
